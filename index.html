@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뜨개질로 완성하는 니트</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="column">
+  <section class="cam-wrap">
+    <canvas id="cam" aria-label="내 모습"></canvas>
+    <p id="camMsg" class="cam-msg">카메라 연결 중…</p>
+    <div class="hud">
+      <span id="handState">-</span>
+      <b id="pct">0%</b>
+      <button id="reset" type="button" title="처음부터 다시 뜨기 (R)">다시 뜨기</button>
+    </div>
+    <p class="guide" id="guide">두 손을 모으고 뜨개질하듯 검지 끝을 번갈아 움직여 보세요</p>
+    <div class="meter"><i id="meter"></i></div>
+  </section>
+
+  <section class="art-wrap">
+    <canvas id="art" aria-label="니트 작품"></canvas>
+    <div id="done" class="done" hidden>완성!</div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
