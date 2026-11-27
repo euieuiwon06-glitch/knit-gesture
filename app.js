@@ -197,7 +197,7 @@ function tick(now) {
     if (stitches >= TOTAL) $("done").hidden = false;
   }
   drawArt(now);
-  $("meter").style.width = `${Math.round((intensity / MAX_BOOST) * 100)}%`;
+  $("meter").style.transform = `scaleX(${(intensity / MAX_BOOST).toFixed(3)})`;
   $("pct").textContent = `${Math.floor((stitches / TOTAL) * 100)}%`;
   $("guide").classList.toggle("off", stitches > COLS * 2 && stitches < TOTAL);
   requestAnimationFrame(tick);
